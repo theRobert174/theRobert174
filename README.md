@@ -55,7 +55,7 @@
 
 ### 🌱 More about me
 
-More detail on my background and portfolio pieces lives on my [portfolio site](https://www.linkedin.com/in/rodrigo-antonio-martinez-macias/) (WIP) and [LinkedIn](https://www.linkedin.com/in/rodrigo-antonio-martinez-macias/).
+More detail on my background and portfolio pieces lives on my [portfolio site](https://rodrigomartinez.dev/) and [LinkedIn](https://www.linkedin.com/in/rodrigo-antonio-martinez-macias/).
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=theRobert174&show_icons=true&theme=tokyonight&hide_border=true" alt="Rodrigo's GitHub stats" />
