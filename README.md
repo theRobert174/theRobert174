@@ -18,7 +18,7 @@
 
 ### ⚡ What I'm doing right now
 
-- 🏢 Looking for new opportunities - open to work.
+- 🏢 Open to front-end roles focused on Angular and TypeScript.
 
 ### 🧠 Currently leveling up
 
