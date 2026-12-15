@@ -18,7 +18,7 @@
 
 ### ⚡ What I'm doing right now
 
-- 🏢 Front-End Developer at **Citro Internet**, creating a PWA-based ERP manager with **Angular 21 + IBM Carbon Components** and a customer portal with **Angular 21 + Spartan UI**. I occasionally make updates to a **GoLang API** with **PostgreSQL**.
+- 🏢 Looking for new opportunities - open to work.
 
 ### 🧠 Currently leveling up
 
